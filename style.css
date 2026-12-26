@@ -1,0 +1,87 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+
+/* Navbar */
+nav { display: flex; justify-content: space-between; padding: 20px; background: #333; color: white; }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: white; text-decoration: none; }
+
+/* Hero Section */
+header { height: 300px; background: #f47920; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+/* Menu Section Styling */
+.menu { padding: 50px 10%; background: #fff; }
+.menu h2 { text-align: center; margin-bottom: 40px; }
+
+/* Grid Layout ကို သုံးထားခြင်း */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* အလိုအလျောက် Layout ချိန်ညှိပေးတယ် */
+    gap: 30px;
+}
+
+.menu-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.menu-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* ပုံတွေ အရွယ်အစားမပျက်အောင် ထိန်းချုပ်ခြင်း */
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: bold;
+    color: #ff5722;
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+.contact { padding: 50px 10%; background: #fff; }
+.contact h2 { text-align: center; margin-bottom: 30px; }
+
+.contact-container { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 40px; 
+    flex-wrap: wrap; /* ဖုန်းမှာဆိုရင် အောက်ကိုဆင်းသွားဖို့ */
+}
+
+.contact-info, .contact-form { flex: 1; min-width: 300px; }
+
+/* Form ပုံစံထုတ်ခြင်း */
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    width: 100%;
+    background: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* Menu Section */
+.menu-container { display: flex; justify-content: center; padding: 40px; gap: 20px; }
+.menu-item { border: 1px solid #ddd; padding: 20px; width: 200px; text-align: center; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    .menu-container { flex-direction: column; align-items: center; }
+
+}
